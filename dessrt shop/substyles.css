@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+header {
+    background-color: #ff7f50;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+}
+
+main {
+    padding: 2em;
+    text-align: center;
+}
+
+button {
+    background-color: #ff7f50;
+    color: white;
+    border: none;
+    padding: 1em 2em;
+    font-size: 1em;
+    cursor: pointer;
+    margin: 1em 0;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #e76e3c;
+}
+
+.subscription-box {
+    background-color: white;
+    padding: 2em;
+    margin: 2em auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+
+.subscription-box h2 {
+    color: #ff7f50;
+}
+
+.subscription-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.subscription-box ul li {
+    background-color: #f8f9fa;
+    margin: 0.5em 0;
+    padding: 1em;
+    border-radius: 5px;
+}
+
+.plans {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2em;
+}
+
+.plan {
+    background-color: #f8f9fa;
+    padding: 1em;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.plan h4 {
+    color: #ff7f50;
+}
+
+.plan p {
+    font-size: 1.2em;
+    color: #333;
+}
+
+.plan button {
+    margin-top: 1em;
+}
